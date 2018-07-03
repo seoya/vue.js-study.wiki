@@ -55,6 +55,8 @@ var vm = new Vue({
 })
 ```
 * data 옵션
+
+data 옵션에 주어진 모든 속성들은 인스턴스 내부에서 직접 사용 하지 않고 프록시 처리 합니다.
 ``` html
 var model = {
   number = 2
@@ -65,5 +67,40 @@ var vm = new Vue({
 })
 ```
 * computed 옵션
+
+함수 형태지만 속성처럼 취급합니다. (계산된 속성)
+
+``` html
+var vm = new Vue({
+  el: '#app',
+  data: { number : 0 },
+  computed : {
+    multi : function() {
+      var a =  Number(this.number);
+      if ( Number.isNaN(n)|| n<1) return 0;
+      return number * 10;
+    }
+  }
+});
+```
+vm.multi => 10 * 0 값이 도출 됩니다.
+
 * methods 옵션
+``` html
+var vm = new Vue({
+  el: '#app',
+  data: { number : 0 },
+  methods : {
+    multi : function() {
+      var a =  Number(this.number);
+      if ( Number.isNaN(n)|| n<1) return 0;
+      return number * 10;
+    }
+  }
+});
+```
+`computed` 와 동일해보이지만 `methods` 옵션은 매번 함수 계산을 하고, `computed` 옵션은 캐싱된 결과를 바로 리턴만 합니다.
 * watch 옵션
+
+## 인스턴스 라이프사이클
+![](https://kr.vuejs.org/images/lifecycle.png)
