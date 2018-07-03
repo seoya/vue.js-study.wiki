@@ -39,7 +39,7 @@ Vue.js를 사용하기 위해 CDN으로 js를 script 태그로 포함했고, 새
 참조할 엘리먼트인 id가 #app인 div를 Vue가 알아챌 수 있도록 가리킵니다.
 
 
-## Vue 인스턴스
+## Vue 인스턴스 (ViewModel)
 모든 Vue 앱은 Vue 함수로 새 인스턴스를 만드는 것부터 시작합니다.
 ``` html
 var vm = new Vue({
@@ -48,6 +48,22 @@ var vm = new Vue({
 ```
 옵션에는 다음과 같은 것들이 포함되어 있습니다.
 
-* el 옵션
+* el 옵션 : 인스턴스에 연결할 HTML 요소
+``` html
+var vm = new Vue({
+  el: '#app' 
+})
+```
 * data 옵션
-* compute 옵션
+``` html
+var model = {
+  number = 2
+}
+var vm = new Vue({
+  el: '#app',
+  data: model
+})
+```
+* computed 옵션
+* methods 옵션
+* watch 옵션
