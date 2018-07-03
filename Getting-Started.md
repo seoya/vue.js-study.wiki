@@ -48,13 +48,15 @@ var vm = new Vue({
 ```
 옵션에는 다음과 같은 것들이 포함되어 있습니다.
 
-* el 옵션 : 인스턴스에 연결할 HTML 요소
+* `el` 옵션
+
+인스턴스에 연결할 HTML 요소
 ``` html
 var vm = new Vue({
   el: '#app' 
 })
 ```
-* data 옵션
+* `data` 옵션
 
 data 옵션에 주어진 모든 속성들은 인스턴스 내부에서 직접 사용 하지 않고 프록시 처리 합니다.
 ``` html
@@ -66,7 +68,7 @@ var vm = new Vue({
   data: model
 })
 ```
-* computed 옵션
+* `computed` 옵션
 
 함수 형태지만 속성처럼 취급합니다. (계산된 속성)
 
@@ -85,7 +87,7 @@ var vm = new Vue({
 ```
 vm.multi => 10 * 0 값이 도출 됩니다.
 
-* methods 옵션
+* `methods` 옵션
 ``` html
 var vm = new Vue({
   el: '#app',
@@ -100,7 +102,7 @@ var vm = new Vue({
 });
 ```
 `computed` 와 동일해보이지만 `methods` 옵션은 매번 함수 계산을 하고, `computed` 옵션은 캐싱된 결과를 바로 리턴만 합니다.
-* watch 옵션
+
 
 ## 인스턴스 라이프사이클
 ![](https://kr.vuejs.org/images/lifecycle.png)
