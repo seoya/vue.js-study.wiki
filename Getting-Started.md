@@ -1,7 +1,9 @@
 ## Download Files
 소규모 작업인 경우 단순 CDN 연결로 사용 할 수 있습니다.
 
-<pre><code><script src="https://cdn.jsdelivr.net/npm/vue"></script></code></pre>
+``` html
+<script src="https://cdnjs.cloudflare.com/ajax/libs/vue/2.0.3/vue.min.js"></script>
+```
 대규모 작업인 경우 npm을 이용하여 직접 다운로드 받아 사용하는 것을 추천합니다.
 
 이번 스터디는 소규모(개인) 프로젝트로 CDN을 주로 사용할 예정이므로 해당 내용은 생략하겠습니다.
@@ -11,10 +13,41 @@
 [NPM 다운로드 방법](https://kr.vuejs.org/v2/guide/installation.html#NPM)
 
 ## 렌더링 방법
-선언적 렌더링 : 템플릿 구문을 사용하여 DOM에 데이터를 렌더링 합니다.
+템플릿 구문을 사용하여 DOM에 데이터를 렌더링 합니다.
 
+``` html
+<html>
+<head>
+  <title>Hello</title>
+</head>
+<body>
 <div id="app">
   {{ message }}
 </div>
+</body>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/vue/2.0.3/vue.min.js"></script>
+<script>
+  new Vue({
+    el: '#app'
+  })
+</script>
+</html>
+```
+
+Vue.js를 사용하기 위해 CDN으로 js를 script 태그로 포함했고, 새로운 Vue 인스턴스를 만들었습니다.
+
+참조할 엘리먼트인 id가 #app인 div를 Vue가 알아챌 수 있도록 가리킵니다.
 
 
+## Vue 인스턴스
+모든 Vue 앱은 Vue 함수로 새 인스턴스를 만드는 것부터 시작합니다.
+``` html
+var vm = new Vue({
+  // 옵션
+})
+```
+옵션에는 다음과 같은 것들이 포함되어 있습니다.
+
+* el 옵션
+* data 옵션
+* compute 옵션
