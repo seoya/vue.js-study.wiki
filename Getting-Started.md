@@ -10,3 +10,11 @@
 
 [NPM 다운로드 방법](https://kr.vuejs.org/v2/guide/installation.html#NPM)
 
+## 렌더링 방법
+선언적 렌더링 : 템플릿 구문을 사용하여 DOM에 데이터를 렌더링 합니다.
+
+<div id="app">
+  {{ message }}
+</div>
+
+
