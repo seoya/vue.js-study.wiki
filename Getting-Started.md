@@ -76,6 +76,7 @@ model.number = 4
 
 vm.$data.number = 5
 
+[예제1](https://kr.vuejs.org/v2/guide/index.html#%EC%A1%B0%EA%B1%B4%EB%AC%B8%EA%B3%BC-%EB%B0%98%EB%B3%B5%EB%AC%B8)
 
 * `computed` 옵션
 
@@ -111,7 +112,7 @@ var vm = new Vue({
 });
 ```
 `computed` 와 동일해보이지만 `methods` 옵션은 매번 함수 계산을 하고, `computed` 옵션은 캐싱된 결과를 바로 리턴만 합니다.
-
+[예제2](https://kr.vuejs.org/v2/guide/index.html#%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%9E%85%EB%A0%A5-%ED%95%B8%EB%93%A4%EB%A7%81)
 
 ## 인스턴스 라이프사이클
 ![](https://kr.vuejs.org/images/lifecycle.png)
