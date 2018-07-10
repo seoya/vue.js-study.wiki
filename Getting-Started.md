@@ -68,6 +68,15 @@ var vm = new Vue({
   data: model
 })
 ```
+[ 데이터에 접근하는 방법 ]
+
+vm.number = 3
+
+model.number = 4
+
+vm.$data.number = 5
+
+
 * `computed` 옵션
 
 함수 형태지만 속성처럼 취급합니다. (계산된 속성)
